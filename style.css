@@ -195,13 +195,11 @@ nav{
 }
 
 .facilities h1{
-    text-align: center;
-    font-size: 50px;
-    color: #ffffff;
+    text-align: left;
+    font-size: 60px;
+    color: #000732;
     margin-bottom: 80px;
 }
-
-/* ---------- First & Third Row ---------- */
 
 .row11{
     display: flex;
@@ -211,8 +209,6 @@ nav{
     margin-bottom: 120px;
 }
 
-/* ---------- Second Row ---------- */
-
 .row22{
     display: flex;
     flex-direction: row-reverse;
@@ -221,8 +217,6 @@ nav{
     gap: 80px;
     margin-bottom: 120px;
 }
-
-/* ---------- Image ---------- */
 
 .faci-img{
     flex: 1;
@@ -240,8 +234,6 @@ nav{
 .faci-img img:hover{
     transform: scale(1.03);
 }
-
-/* ---------- Text ---------- */
 
 .faci-para{
     flex: 1;
@@ -294,7 +286,6 @@ nav{
     margin-bottom: 50px;
     padding: 0;
 }
-/*================ FOOTER ================*/
 
 .footer{
     width:100%;
